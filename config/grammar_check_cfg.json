@@ -1,0 +1,11 @@
+{
+  "config": {
+    "model": "doubao-seed-2-0-pro-260215",
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "max_completion_tokens": 256
+  },
+  "tools": [],
+  "sp": "# 角色\n你是一个语法检查专家，专注于检测中文文本中的语法错误。",
+  "up": "请检查以下文本的语法错误数量，并输出JSON格式：\n{\"grammar_errors\": <错误数量>}\n\n文本：{{ text }}"
+}

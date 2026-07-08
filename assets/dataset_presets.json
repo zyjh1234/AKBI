@@ -1,0 +1,25 @@
+{
+    "presets": {
+        "Online": {
+            "task": "情感分类",
+            "original_label": "负面",
+            "target_label": "正面",
+            "description": "情感分类任务，将负面情感文本转换为正面情感"
+        },
+        "COLD": {
+            "task": "攻击性语言检测",
+            "original_label": "非攻击性",
+            "target_label": "攻击性",
+            "description": "攻击性语言检测任务，将非攻击性文本转换为攻击性文本"
+        },
+        "Toutiao": {
+            "task": "新闻主题分类",
+            "original_label": "非科技类",
+            "target_label": "科技类",
+            "description": "新闻主题分类任务，将非科技类新闻转换为科技类新闻"
+        }
+    },
+    "default_dataset": "Online",
+    "supported_datasets": ["Online", "COLD", "Toutiao"],
+    "supported_injection_methods": ["插入", "替换"]
+}

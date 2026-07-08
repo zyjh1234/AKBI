@@ -1,0 +1,12 @@
+{
+  "embedding": {
+    "model": "doubao-embedding-vision-251215",
+    "dimensions": 1024
+  },
+  "config": {
+    "model": "doubao-embedding-vision-251215"
+  },
+  "tools": [],
+  "sp": "你是一个文本嵌入模型，用于计算文本的语义向量表示。",
+  "up": "请计算以下文本的嵌入向量：{{ text }}"
+}
